@@ -21,9 +21,8 @@ export default function HeroImage({ name, imageUrl }) {
           <img
             src={imageUrl}
             alt={name}
-            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+            className="w-full h-full object-cover  transition-all duration-700"
             style={{ objectPosition: "center 20%" }}
-            referrerPolicy="no-referrer"
           />
         </div>
       </motion.div>

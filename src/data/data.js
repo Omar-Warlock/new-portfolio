@@ -1,18 +1,20 @@
-import htmlIcon from "../assets/skills/html.png";
-import cssIcon from "../assets/skills/css.png";
-import jsIcon from "../assets/skills/js.png";
-import reactIcon from "../assets/skills/react.png";
+import heroImage from "../assets/heroImg.webp";
+import htmlIcon from "../assets/skills/html.webp";
+import cssIcon from "../assets/skills/css.webp";
+import jsIcon from "../assets/skills/js.webp";
+import reactIcon from "../assets/skills/react.webp";
 import nextIcon from "../assets/skills/next.webp";
 import tailwindIcon from "../assets/skills/tailwind.webp";
-import vscodeIcon from "../assets/skills/vscode.png";
-import githubIcon from "../assets/skills/github.png";
-import gitIcon from "../assets/skills/git.png";
+import vscodeIcon from "../assets/skills/vscode.webp";
+import githubIcon from "../assets/skills/github.webp";
+import gitIcon from "../assets/skills/git.webp";
 
 export const profileData = {
   name: "Omar Mahmoud",
   title: "Front-end Architect",
   email: "omarwww363@gmail.com",
   resumeUrl: "#",
+  heroImage: heroImage,
 
   about: {
     description:
@@ -24,51 +26,15 @@ export const profileData = {
   },
 
   skills: [
-    {
-      name: "HTML",
-      level: "Expert",
-      icon: htmlIcon,
-    },
-    {
-      name: "CSS",
-      level: "Expert",
-      icon: cssIcon,
-    },
-    {
-      name: "JS",
-      level: "Advanced",
-      icon: jsIcon,
-    },
-    {
-      name: "REACT",
-      level: "Advanced",
-      icon: reactIcon,
-    },
-    {
-      name: "NEXT",
-      level: "Intermediate",
-      icon: nextIcon,
-    },
-    {
-      name: "TAILWIND",
-      level: "Expert",
-      icon: tailwindIcon,
-    },
-    {
-      name: "VSCODE",
-      level: "Expert",
-      icon: vscodeIcon,
-    },
-    {
-      name: "GITHUB",
-      level: "Expert",
-      icon: githubIcon,
-    },
-    {
-      name: "GIT",
-      level: "Expert",
-      icon: gitIcon,
-    },
+    { name: "HTML", level: "Expert", icon: htmlIcon },
+    { name: "CSS", level: "Expert", icon: cssIcon },
+    { name: "JS", level: "Advanced", icon: jsIcon },
+    { name: "REACT", level: "Advanced", icon: reactIcon },
+    { name: "NEXT", level: "Intermediate", icon: nextIcon },
+    { name: "TAILWIND", level: "Expert", icon: tailwindIcon },
+    { name: "VSCODE", level: "Expert", icon: vscodeIcon },
+    { name: "GITHUB", level: "Expert", icon: githubIcon },
+    { name: "GIT", level: "Expert", icon: gitIcon },
   ],
 
   projects: [
