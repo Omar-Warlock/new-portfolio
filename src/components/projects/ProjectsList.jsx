@@ -4,12 +4,12 @@ import ProjectCard from "./ProjectCard";
 
 export default function ProjectsList({ projects }) {
   return (
-    <div className="space-y-5 sm:space-y-6 md:space-y-8">
-      <AnimatePresence mode="popLayout">
+    <AnimatePresence mode="popLayout">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}
-      </AnimatePresence>
-    </div>
+      </div>
+    </AnimatePresence>
   );
 }
